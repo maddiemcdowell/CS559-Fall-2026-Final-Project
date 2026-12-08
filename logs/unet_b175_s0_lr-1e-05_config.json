@@ -1,0 +1,1 @@
+{"budget": 175, "seed": 0, "pretrained": true, "aug": true, "loss": "bce+dice", "lr": 1e-05, "size": 352, "best_val_dice": 0.7949843786011345, "epochs_run": 50, "train_minutes": 9.883728337287902}
